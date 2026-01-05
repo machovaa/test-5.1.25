@@ -1,0 +1,115 @@
+:root{
+    --bg:#00336d; 
+    --card-bg:#fff6a8; 
+    --card-border:#c62828; 
+    --text:#e6eef6; 
+    --muted:#a8b3c0;
+    --accent:#ffd54f;
+    --max-width:800px;
+    font-family: Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:linear-gradient(180deg,var(--bg),#07101a);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.45;
+    padding:2rem;
+  }
+  
+  main{max-width:1200px;margin:0 auto}
+  
+  .site-header h1{
+    font-size:2rem;
+    margin:0 0 .5rem 0;
+    cursor:pointer;
+    color:var(--accent);
+  }
+  .site-header.small h1{font-size:1.4rem}
+  .lead{color:var(--muted);margin-top:0;margin-bottom:1rem}
+  
+  .public-info, .application, .login-box{
+    margin:1rem 0 2rem 0;
+  }
+  
+  form fieldset{
+    background:var(--card-bg);
+    border:3px solid var(--card-border);
+    color:#111;
+    padding:1rem 1.2rem;
+    border-radius:6px;
+    width:var(--max-width);
+    max-width:calc(100% - 2rem);
+    margin:0 auto;
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+  }
+
+  label{
+    display:block;
+    margin-top:0.75rem;
+    font-weight:600;
+    font-size:.95rem;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="number"],
+  input[type="password"],
+  select,
+  input[type="file"]{
+    display:block;
+    width:100%;
+    padding:.5rem;
+    border:1px solid rgba(0,0,0,.15);
+    border-radius:4px;
+    font-size:1rem;
+    margin-top:.25rem;
+  }
+
+  select[multiple]{
+    height:auto;
+  }
+
+  .buttons{
+    display:flex;
+    gap:0.5rem;
+    margin-top:1rem;
+  }
+  button{
+    background:#2b7b9f;
+    color:white;
+    border:0;
+    padding:.6rem .9rem;
+    border-radius:4px;
+    cursor:pointer;
+    font-weight:700;
+  }
+  button[type="reset"]{background:#6b6b6b}
+  button:active{transform:translateY(1px)}
+  
+  .warning{
+    margin-top:.5rem;
+    color:#7a1a1a;
+    background:#ffdede;
+    padding:.4rem .6rem;
+    border-radius:4px;
+    font-weight:700;
+  }
+  
+  .result{
+    margin-top:1rem;
+    padding:.5rem;
+    background:rgb(31, 28, 207);
+    border-radius:4px;
+    color:var(--text);
+  }
+  
+  .site-footer{color:var(--muted);font-size:.9rem;margin-top:1.5rem}
+
+  @media (max-width:600px){
+    body{padding:1rem}
+    .site-header h1{font-size:1.4rem}
+  }

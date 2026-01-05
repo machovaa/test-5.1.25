@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Přihlášení — Klub pokročilé akademické reflexe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="site-header small">
+      <h1 id="site-title-login" tabindex="0">Klub pokročilé akademické reflexe — přihlášení</h1>
+      <p class="lead">Zde najdeš přihlášení i samotnou přihlášku do klubu.</p>
+      <p><a class="link" href="index.html">Zpět na veřejnou stránku</a></p>
+    </header>
+
+    <section class="application">
+
+      <form id="application-form"
+            action="https://formsubmit.co/lmachova@spskt.cz"
+            method="POST"
+            enctype="multipart/form-data"
+            novalidate>
+  
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="Přihláška do Klubu pokročilé akademické reflexe">
+
+        <fieldset>
+          <legend>Přihláška do Klubu</legend>
+
+          <label for="nickname">Přezdívka (povinné)</label>
+          <input id="nickname" name="nickname" type="text" required placeholder="Tvoje přezdívka">
+
+          <label for="semesters">Počet ukončených semestrů (celé číslo)</label>
+          <input id="semesters" name="semesters" type="number" step="1" min="0" placeholder="0">
+
+          <label for="door">Číslo oblíbených dveří (2 písmena, 3 čísla)</label>
+          <input id="door" name="door" type="text" pattern="[A-Za-z]{2}\d{3}" title="2 písmena a 3 čísla, např. UN533" placeholder="UN533">
+
+          <label for="matrix-type">Oblíbený typ matice</label>
+          <select id="matrix-type" name="matrixType">
+            <option value="">-- vyber --</option>
+            <option value="symetricka">Symetrická</option>
+            <option value="diagonalni">Diagonální</option>
+            <option value="nahodna">Náhodná</option>
+          </select>
+
+          <label for="quadratic-range">Vztah ke kvadratickým formám (0 - netuším, 100 - učil bych ostatní) <span id="range-value">50</span></label>
+          <input id="quadratic-range" name="quadraticRange" type="range" min="0" max="100" value="50">
+
+          <label for="distinguish">Dokážu rozlišit (více možností: podrž Ctrl)</label>
+          <select id="distinguish" name="distinguish" multiple size="4">
+            <option value="pozitivne_def">pozitivně definitní</option>
+            <option value="semidef">semidefinitní</option>
+            <option value="indef">indefinitní</option>
+            <option value="nadeje">záleží na náladě</option>
+          </select>
+
+          <label for="test-image">Obrázek mého testu z Lineární algebry (obrázek)</label>
+          <input id="test-image" name="testImage" type="file" accept="image/*">
+
+          <label for="email">Email (povinné)</label>
+          <input id="email" name="email" type="email" required placeholder="tvoje@domena.cz">
+
+          <label for="email2">Email znovu pro kontrolu (povinné)</label>
+          <input id="email2" name="email2" type="email" required placeholder="tvoje@domena.cz">
+          <div id="email-warning" class="warning" role="alert" aria-live="polite" hidden>
+            E-maily se neshodují.
+          </div>
+
+          <div class="buttons">
+            <button id="submit-btn" type="submit">Odeslat přihlášku</button>
+            <button type="reset">Reset</button>
+          </div>
+
+          <div id="result" class="result" aria-live="polite"></div>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
